@@ -10,7 +10,8 @@ tucked under one paw — in front of an exploded sofa, and swears it has
 never seen this sofa before. A crooked "BEFORE" portrait hangs on the wall.
 
 Entry for the [Sofa Fluff Denial](https://make.fun/c/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
-competition on [make.fun](https://make.fun).
+competition on [make.fun](https://make.fun) — bounty page:
+https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1
 
 ## Run
 
